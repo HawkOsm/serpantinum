@@ -314,6 +314,19 @@ QtObject {
             expandGroupCross: false,
             face: "faces/info/InfoFace.qml"
         },
+        "digest": {
+            name: typeof I18n !== "undefined" ? I18n.t("guide.bar.modules.digest", "Digest") : "Digest",
+            icon: "󰃖",
+            defaultVariant: "default",
+            styleKey: "",
+            accent: "peach",
+            z: 10,
+            aliases: ["osm-digest"],
+            groupable: true,
+            defaultZone: "right",
+            expandGroupCross: false,
+            face: "faces/digest/DigestFace.qml"
+        },
         "weather": {
             name: typeof I18n !== "undefined" ? I18n.t("guide.bar.modules.weather", "Weather") : "Weather",
             icon: "󰖐",

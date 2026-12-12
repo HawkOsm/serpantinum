@@ -444,7 +444,8 @@ Item {
 
             historyModel.insert(0, notifData);
 
-            if (!root.isStartup && !root.sysPanelOpen) {
+            // serp-mods digest: low urgency (0) goes to history only, never a pop-up.
+            if (!root.isStartup && !root.sysPanelOpen && n.urgency !== 0) {
                 let newPopup = {
                     "uid":           currentUid,
                     "latestUid":     currentUid,

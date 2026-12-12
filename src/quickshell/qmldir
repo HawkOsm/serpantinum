@@ -35,6 +35,8 @@ Polkit 1.0 polkit/Polkit.qml
 WellbeingLimitOverlay 1.0 guide/wellbeing/WellbeingLimitOverlay.qml
 WhatsNewPopup 1.0 whatsnew/WhatsNewPopup.qml
 PresetInstallPopup 1.0 guide/general/PresetInstallPopup.qml
+DigestData 1.0 digest/DigestData.qml
+DigestPanel 1.0 digest/DigestPanel.qml
 singleton PolkitService 1.0 polkit/PolkitService.qml
 singleton NotificationManager 1.0 notifications/NotificationManager.qml
 

@@ -91,6 +91,24 @@ var SURFACES = {
             "right": { anchor: "top-right", mt: 5, mr: 52 }
         }
     },
+    "digest": {
+        id: "digest",
+        aliases: ["osm-digest"],
+        host: "master",
+        comp: "digest/DigestPanel.qml",
+        barRelative: true,
+        draggable: false,
+        preservePosition: false,
+        exclusiveGroup: "popover",
+        w: 460,
+        h: 640,
+        pos: {
+            "top": { anchor: "top-right", mt: 52, mr: 5 },
+            "bottom": { anchor: "bottom-right", mb: 52, mr: 5 },
+            "left": { anchor: "bottom-left", ml: 52, mb: 5 },
+            "right": { anchor: "bottom-right", mr: 52, mb: 5 }
+        }
+    },
     "notifications": {
         id: "notifications",
         aliases: [],
